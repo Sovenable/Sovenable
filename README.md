@@ -1,16 +1,12 @@
-### Hi there 👋
+<h2 align="center">Halo, saya Fakhri 👋</h2>
 
-<!--
-**Sovenable/Sovenable** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Lulusan Teknik Informatika ITERA (2026) yang berfokus pada UI/UX design.<br>
+  Bandar Lampung · Sedang mencari magang atau posisi junior di bidang UI/UX
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://portofolio-fakhrinur.vercel.app"><img src="https://img.shields.io/badge/PORTOFOLIO-30363d?style=for-the-badge" alt="Portofolio"></a>
+  <a href="https://www.linkedin.com/in/m-fakhri-nur/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.figma.com/@fakhrinur"><img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge" alt="Figma"></a>
+</p>
